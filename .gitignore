@@ -56,3 +56,9 @@ Thumbs.db
 # Project specific
 backups/
 /out/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
